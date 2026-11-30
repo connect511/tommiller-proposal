@@ -423,9 +423,10 @@ bB.onclick=()=>show('before');bA.onclick=()=>show('after');show('after');
 
 // carousel: dots + play visible video
 const car=document.getElementById('car'),slides=[...car.children],dots=[...document.querySelectorAll('#dots i')],vids=[...document.querySelectorAll('video')];
-const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector('video');if(e.intersectionRatio>.6){v.play().catch(()=>{});dots.forEach((d,i)=>d.classList.toggle('on',slides[i]===e.target))}else{v.pause()}}),{root:car,threshold:[.6]});
+let cur=0,carVis=false;
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector('video');if(e.intersectionRatio>.6){cur=slides.indexOf(e.target);if(carVis)v.play().catch(()=>{});dots.forEach((d,i)=>d.classList.toggle('on',i===cur))}else{v.pause()}}),{root:car,threshold:[.6]});
 slides.forEach(s=>vo.observe(s));
-const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)vids.forEach(v=>v.pause())}),{threshold:0});so.observe(car);
+const so=new IntersectionObserver(es=>es.forEach(e=>{carVis=e.isIntersecting;if(carVis){slides[cur].querySelector('video').play().catch(()=>{})}else{vids.forEach(v=>v.pause())}}),{threshold:.25});so.observe(car);
 document.querySelectorAll('.vid').forEach(w=>{const v=w.querySelector('video'),b=w.querySelector('.snd');
   w.addEventListener('click',()=>{const un=v.muted;vids.forEach(o=>{o.muted=true;o.parentElement.querySelector('.snd').textContent='Sound'});if(un){v.muted=false;v.play();b.textContent='Mute'}})});
 
