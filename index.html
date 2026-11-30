@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishabh × Tom Miller — Personal Brand Proposal | Digistick</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--cream:#fff7ef;--ink:#1c1c1c;--mute:#6b6b6b;--dim:#9a9a9a;--line:#dddddd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+section{padding:110px 0;border-top:1px solid var(--line)}
+section:nth-of-type(even){background:var(--cream)}
+.eyebrow{font-size:11px;line-height:1;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-weight:400;text-transform:uppercase;letter-spacing:.08em}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.25;margin:18px 0 22px}
+h2 em,h1 em{font-style:normal;color:var(--mute)}
+h3{font-size:24px;line-height:1.2}
+.lead{font-size:18px;color:var(--mute);max-width:720px}
+.num{font-size:11px;letter-spacing:.18em;color:var(--mute)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+nav img{height:16px}
+nav .links{display:flex;gap:24px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:900px){nav .links{display:none}}
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;border:0;background:var(--cream)}
+.hero h1{font-size:clamp(36px,6vw,76px);line-height:1.08;letter-spacing:.06em;margin:26px 0 30px}
+.hero .meta{display:grid;grid-template-columns:repeat(4,auto);gap:14px 48px;margin-top:54px;padding-top:28px;border-top:1px solid var(--line);max-width:860px}
+.hero .meta div span{display:block;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.hero .meta div b{font-weight:400;font-size:15px}
+@media(max-width:760px){.hero .meta{grid-template-columns:1fr 1fr}}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--bg);border:1px solid var(--line);padding:30px}
+.card h4{font-weight:500;font-size:12px;line-height:1.3;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:12px}
+.card p,.card li{color:var(--mute);font-size:15px}
+.card ul{list-style:none}
+.card li{padding:8px 0;border-bottom:1px solid var(--line)}
+.card li:last-child{border:0}
+.stat b{display:block;font-size:52px;font-weight:400;line-height:1;color:var(--ink);margin-bottom:8px}
+.stat span{font-size:13px;color:var(--mute)}
+.road{display:grid;grid-template-columns:repeat(4,1fr);margin-top:50px;border-top:1px solid var(--ink)}
+.road>div{padding:26px 24px 0 0;position:relative}
+.road>div:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.road h4{font-size:18px;font-weight:400;text-transform:uppercase;letter-spacing:.1em;margin:8px 0 10px}
+.road small{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.road ul{list-style:none;color:var(--mute);font-size:14.5px}
+.road li{padding:4px 0}
+@media(max-width:900px){.road{grid-template-columns:1fr 1fr;row-gap:40px}}
+.cat{display:grid;grid-template-columns:320px 1fr;gap:64px;padding:70px 0;border-top:1px solid var(--line);align-items:start}
+.cat:first-of-type{border-top:0}
+.cat.flip{grid-template-columns:1fr 320px}
+.cat.flip .phone-col{order:2}
+@media(max-width:900px){.cat,.cat.flip{grid-template-columns:1fr}.cat.flip .phone-col{order:0}}
+.phone{position:relative;width:290px;max-width:100%;aspect-ratio:9/16;border-radius:28px;padding:8px;background:#111;margin:0 auto}
+.phone.land{aspect-ratio:16/10;width:320px;border-radius:14px}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:21px;background:#222;display:block}
+.phone.land video{border-radius:8px}
+.phone .snd{position:absolute;bottom:20px;right:20px;background:#fff;border:0;color:var(--ink);font:500 10.5px "Instrument Sans";letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:30px;cursor:pointer}
+.ref{text-align:center;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-top:16px}
+.minis{display:flex;gap:14px;justify-content:center;margin-top:20px}
+.minis .phone{width:140px;border-radius:18px;padding:5px}
+.minis .phone video{border-radius:14px}
+.cat h3{font-size:clamp(24px,2.8vw,34px);margin:10px 0 16px}
+.cat .why{font-size:17px;color:var(--ink);max-width:640px;margin-bottom:26px}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin:26px 0;background:var(--bg)}
+.spec div{padding:16px 20px;border-right:1px solid var(--line)}
+.spec div:last-child{border:0}
+.spec span{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.spec b{font-weight:400;font-size:15px}
+@media(max-width:600px){.spec{grid-template-columns:1fr}.spec div{border-right:0;border-bottom:1px solid var(--line)}}
+.ideas{list-style:none;counter-reset:i}
+.ideas li{counter-increment:i;padding:12px 0 12px 44px;border-bottom:1px solid var(--line);position:relative;color:var(--mute);font-size:15.5px}
+.ideas li:before{content:counter(i,decimal-leading-zero);position:absolute;left:0;top:14px;color:var(--dim);font-size:12px;letter-spacing:.1em}
+.ideas li b{color:var(--ink);font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-weight:500;font-size:10.5px;line-height:1.3;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);text-align:left;padding:14px 16px;border-bottom:1px solid var(--ink)}
+td{padding:15px 16px;border-bottom:1px solid var(--line);color:var(--mute);vertical-align:top}
+td:first-child{color:var(--ink)}
+td.r,th.r{text-align:right}
+tr.tot td{color:var(--ink);font-weight:600;border-bottom:0;border-top:1px solid var(--ink)}
+.tbl{overflow-x:auto;margin-top:34px}
+.kit{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+@media(max-width:900px){.kit{grid-template-columns:1fr}}
+.kit .card li{display:flex;justify-content:space-between;gap:14px}
+.kit .card li i{font-style:normal;color:var(--dim);white-space:nowrap;font-size:13px}
+.shoot{border-left:1px solid var(--ink);padding:4px 0 4px 26px}
+.shoot small{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.shoot h4{font-size:20px;font-weight:400;text-transform:uppercase;letter-spacing:.1em;margin:8px 0 12px}
+.price{background:var(--bg);border:1px solid var(--ink);padding:56px;display:grid;grid-template-columns:1.1fr 1fr;gap:56px}
+@media(max-width:900px){.price{grid-template-columns:1fr;padding:30px}}
+.price .big{font-size:clamp(48px,6vw,76px);line-height:1;font-weight:400;letter-spacing:.02em}
+.price .big small{display:block;margin-top:14px;font-size:12px;color:var(--mute);letter-spacing:.18em;text-transform:uppercase}
+.check{list-style:none}
+.check li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
+.check li:before{content:"";position:absolute;left:2px;top:17px;width:11px;height:5px;border-left:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg)}
+.note{font-size:13px;color:var(--dim);margin-top:18px}
+footer{padding:90px 0 70px;border-top:1px solid var(--line);text-align:center;background:var(--cream)}
+footer .logos{display:flex;gap:22px;align-items:center;justify-content:center;margin-bottom:30px;color:var(--dim);font-size:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <img src="tm_logo.svg" alt="Tom Miller">
+  <div class="links">
+    <a href="#idea">Idea</a><a href="#launch">Launch</a><a href="#content">Content</a><a href="#deliverables">Deliverables</a><a href="#production">Production</a><a href="#team">Team</a><a href="#investment">Investment</a>
+  </div>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Personal Branding &amp; Social Media Proposal</div>
+  <h1>Rishabh,<br>the face of <em>Tom Miller.</em></h1>
+  <p class="lead">A complete plan to launch Rishabh as a founder people follow, and to turn that following into quiet, steady demand for Tom Miller eyewear. Strategy, crew, cameras, editing, posting and growth. One team, one monthly fee.</p>
+  <div class="meta">
+    <div><span>Prepared for</span><b>Rishabh, Founder, Tom Miller</b></div>
+    <div><span>Prepared by</span><b>Digistick</b></div>
+    <div><span>Date</span><b>30 November 2026</b></div>
+    <div><span>Engagement</span><b>Monthly retainer</b></div>
+  </div>
+</div></header>
+
+<!-- IDEA -->
+<section id="idea"><div class="wrap">
+  <div class="eyebrow reveal">01 · The idea</div>
+  <h2 class="reveal">People buy from people.<br><em>Luxury buys from taste.</em></h2>
+  <div class="g2" style="margin-top:40px">
+    <div class="reveal">
+      <p class="lead">Tom Miller already has the product: lens-first optics, three clear ranges from Essential to Elite, and a flagship in Model Town. What it doesn't have yet is a face.</p>
+      <p class="lead" style="margin-top:18px">We will build Rishabh into that face: a young Delhi founder with taste, discipline and a point of view, who wears his own frames in every frame of video. His world sells the brand. The brand never has to shout.</p>
+    </div>
+    <div class="card reveal">
+      <h4>What changes in 90 days</h4>
+      <ul>
+        <li>Rishabh goes from no public presence to a daily, recognisable founder voice</li>
+        <li>Every video is collab-posted with @tommillereyewear, so both accounts grow together</li>
+        <li>"Which frame is that?" becomes the most common comment, and our funnel</li>
+        <li>Tom Miller is seen as a luxury house with a founder, not another online store</li>
+        <li>A content library of 90+ videos the brand can reuse for ads</li>
+      </ul>
+    </div>
+  </div>
+  <div class="g4" style="margin-top:60px">
+    <div class="stat reveal"><b>30</b><span>edited videos every month, one every day</span></div>
+    <div class="stat reveal"><b>3</b><span>full-crew shoot days every month</span></div>
+    <div class="stat reveal"><b>5</b><span>content categories, each with its own look</span></div>
+    <div class="stat reveal"><b>1</b><span>long-form luxury podcast episode monthly</span></div>
+  </div>
+</div></section>
+
+<!-- LAUNCH -->
+<section id="launch"><div class="wrap">
+  <div class="eyebrow reveal">02 · How we make him start</div>
+  <h2 class="reveal">From zero to <em>founder on camera</em>,<br>in four steps.</h2>
+  <p class="lead reveal">Rishabh does not need to be a creator already. We handle the thinking, the scripts and the camera. He brings the story and the frames.</p>
+  <div class="road reveal">
+    <div><small>Week 0</small><h4>Onboarding</h4><ul>
+      <li>2-hour story interview with Rishabh</li><li>Brand immersion at the Model Town store</li><li>Audit of current accounts and competitors</li><li>Profile setup: handle, bio, display photo, highlight covers, link page</li><li>On-camera coaching session</li></ul></div>
+    <div><small>Week 1</small><h4>The launch</h4><ul>
+      <li>First shoot day: the Introduction film</li><li>Profile goes live with a 9-post launch grid</li><li>"Meet Rishabh" film posted as a collab with @tommillereyewear</li><li>Announce to existing customers via brand stories</li></ul></div>
+    <div><small>Month 1</small><h4>Daily habit</h4><ul>
+      <li>One video every day, across all 5 categories</li><li>Podcast set built and first episode recorded</li><li>Comments and DMs answered daily</li><li>First monthly report and review</li></ul></div>
+    <div><small>Months 2–3</small><h4>Scale</h4><ul>
+      <li>Double down on the best-performing categories</li><li>Podcast guests from Delhi's luxury and business circles</li><li>Creator collaborations</li><li>Best videos handed over for paid ads</li></ul></div>
+  </div>
+</div></section>
+
+<!-- CONTENT CATEGORIES -->
+<section id="content"><div class="wrap">
+  <div class="eyebrow reveal">03 · Content categories</div>
+  <h2 class="reveal">Five categories.<br><em>One unmistakable founder.</em></h2>
+  <p class="lead reveal">Every category has a reference video below: the look and pace we will match and then make our own for Rishabh. Tap a video for sound.</p>
+
+  <!-- 1 INTRODUCTION -->
+  <div class="cat reveal">
+    <div class="phone-col">
+      <div class="phone"><video src="videos/intro.mp4" poster="videos/intro.jpg" muted loop playsinline preload="none"></video><button class="snd">Sound</button></div>
+      <div class="ref">Reference style · founder introduction</div>
+    </div>
+    <div>
+      <div class="num">CATEGORY 01</div>
+      <h3>The Introduction</h3>
+      <p class="why">Who is Rishabh, why Tom Miller exists, and what he stands for. Seated, lit like a magazine cover, on a set in Tom Miller's own colours. This is the film that launches him and the one every new follower watches first.</p>
+      <div class="spec"><div><span>Per month</span><b>2 videos</b></div><div><span>Length</span><b>45–90 sec</b></div><div><span>Shot on</span><b>Studio set, 2 cameras</b></div></div>
+      <ul class="ideas">
+        <li><b>"Meet Rishabh."</b> The launch film: who he is, the frustration that started Tom Miller, the promise.</li>
+        <li><b>"Why I start with the lens."</b> The brand belief, in his words.</li>
+        <li><b>"What I said no to."</b> The cheap shortcuts Tom Miller refused to take.</li>
+        <li><b>"The Model Town story."</b> Why the first store, and why Delhi.</li>
+        <li><b>Pinned trilogy:</b> three short films pinned to the top of his profile so every visitor understands him in a minute.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2 LUXURY LIFESTYLE -->
+  <div class="cat flip reveal">
+    <div class="phone-col">
+      <div class="phone"><video src="videos/luxury.mp4" poster="videos/luxury.jpg" muted loop playsinline preload="none"></video><button class="snd">Sound</button></div>
+      <div class="ref">Reference style · luxury eyewear lifestyle</div>
+    </div>
+    <div>
+      <div class="num">CATEGORY 02</div>
+      <h3>The Luxury Lifestyle</h3>
+      <p class="why">Cinematic, music-led films of Rishabh's world: the drive, the hotel lounge, the farmhouse, the golf course, the wedding season. No talking. Slow camera, warm grade, and the frame on his face as the hero. This is what makes Tom Miller feel like a luxury house.</p>
+      <div class="spec"><div><span>Per month</span><b>6 videos</b></div><div><span>Length</span><b>15–25 sec</b></div><div><span>Shot on</span><b>Location, gimbal + drone</b></div></div>
+      <ul class="ideas">
+        <li><b>The Drive.</b> Morning in a luxury car, aviators catching the sun. Elite 019 hero.</li>
+        <li><b>Poolside.</b> Five-star hotel, wayfarer, coffee, newspaper. Elite 001 hero.</li>
+        <li><b>The Baraat.</b> Wedding season styling, sherwani with sunglasses.</li>
+        <li><b>Golf Sunday.</b> Wraparound performance frame on the course. Elite 037 hero.</li>
+        <li><b>Old Delhi to Aerocity.</b> One day, two worlds, one frame.</li>
+        <li><b>Travel diaries.</b> Whenever Rishabh travels, a mini-film of the trip.</li>
+      </ul>
+      <p class="note">Frame name and price appear only on the final card. Every film is collab-posted with @tommillereyewear and is ready to run as an ad.</p>
+    </div>
+  </div>
+
+  <!-- 3 PRODUCT EXPLANATION -->
+  <div class="cat reveal">
+    <div class="phone-col">
+      <div class="phone"><video src="videos/product.mp4" poster="videos/product.jpg" muted loop playsinline preload="none"></video><button class="snd">Sound</button></div>
+      <div class="ref">Reference style · founder explains the frame</div>
+      <div class="minis">
+        <div class="phone"><video src="videos/product_detail.mp4" poster="videos/product_detail.jpg" muted loop playsinline preload="none"></video></div>
+      </div>
+      <div class="ref">Reference style · macro product detail</div>
+    </div>
+    <div>
+      <div class="num">CATEGORY 03</div>
+      <h3>Product Explanation</h3>
+      <p class="why">Rishabh holds the frame and tells you why it's built the way it is: the lens, the hinge, the weight, the finish. Founder-to-camera at the store, cut with slow macro detail shots of the product. This turns "premium" from a claim into something you can see.</p>
+      <div class="spec"><div><span>Per month</span><b>8 videos</b></div><div><span>Length</span><b>30–60 sec</b></div><div><span>Shot on</span><b>Store + macro table</b></div></div>
+      <ul class="ideas">
+        <li><b>"The Truth About Sunglasses."</b> A cheap lens vs a Tom Miller lens, under a UV torch.</li>
+        <li><b>The hinge test.</b> Open-close stress test, and why hinge tension matters.</li>
+        <li><b>Essential vs Select vs Elite.</b> What you actually pay for at each level.</li>
+        <li><b>Frame Check.</b> Rishabh picks the right shape for a customer's face, live at the store.</li>
+        <li><b>New drop unboxing.</b> First look at each new model, by the founder.</li>
+        <li><b>"What polarised really means."</b> Simple lens education, product in hand.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 4 LUXURY PODCAST -->
+  <div class="cat flip reveal">
+    <div class="phone-col">
+      <div class="phone"><video src="videos/podcast.mp4" poster="videos/podcast.jpg" muted loop playsinline preload="none"></video><button class="snd">Sound</button></div>
+      <div class="ref">Reference style · luxury podcast set</div>
+    </div>
+    <div>
+      <div class="num">CATEGORY 04</div>
+      <h3>The Luxury Podcast</h3>
+      <p class="why">A signature podcast hosted by Rishabh on a warm, designed set. He talks style, taste, money and building a brand with founders, designers, stylists and achievers from Delhi. Long episodes build authority on YouTube; short clips bring reach on Instagram. The host and every guest wear Tom Miller.</p>
+      <div class="spec"><div><span>Per month</span><b>1 full episode + 6 clips</b></div><div><span>Length</span><b>25–40 min / 30–60 sec</b></div><div><span>Shot on</span><b>3 cameras, studio set</b></div></div>
+      <ul class="ideas">
+        <li><b>Working title: "Through My Lens with Rishabh".</b> The final name and set design are signed off in Week 0.</li>
+        <li><b>Episode 1:</b> Rishabh in the guest chair, interviewed about building Tom Miller.</li>
+        <li><b>Guest ideas:</b> a menswear designer, a luxury car dealer, a wedding stylist, a D2C founder, a fitness personality.</li>
+        <li><b>Recurring segment:</b> "Frame the guest". Rishabh picks a Tom Miller frame for each guest, on camera.</li>
+        <li><b>Distribution:</b> full episode on YouTube, 6 clips on Instagram and Shorts, 1 LinkedIn post per episode.</li>
+      </ul>
+      <p class="note">We handle guest outreach, scheduling, pre-interview research and question sheets.</p>
+    </div>
+  </div>
+
+  <!-- 5 DAILY LIFESTYLE -->
+  <div class="cat reveal">
+    <div class="phone-col">
+      <div class="phone land"><video src="videos/daily.mp4" poster="videos/daily.jpg" muted loop playsinline preload="none"></video><button class="snd">Sound</button></div>
+      <div class="ref">Reference style · founder's daily life</div>
+    </div>
+    <div>
+      <div class="num">CATEGORY 05</div>
+      <h3>Daily Lifestyle</h3>
+      <p class="why">The real Rishabh between the big moments: mornings, the office, sketching new frames, store visits, meetings, workouts, family, late nights. Honest, warm and personal. This is what makes people feel they know him, and it is what keeps them coming back every day.</p>
+      <div class="spec"><div><span>Per month</span><b>8 videos + daily stories</b></div><div><span>Length</span><b>20–45 sec</b></div><div><span>Shot on</span><b>Shoot days + vlog kit</b></div></div>
+      <ul class="ideas">
+        <li><b>"A day in my frames."</b> A full day, cut to 30 seconds.</li>
+        <li><b>From sketch to frame.</b> Rishabh drawing a new design, then holding the finished sample.</li>
+        <li><b>"When you start from nothing."</b> Personal story voiceovers over everyday footage.</li>
+        <li><b>Store Saturdays.</b> Meeting customers at Model Town: "come say hi this weekend".</li>
+        <li><b>Founder Notes.</b> One lesson from the week, said in the car on the way home.</li>
+        <li><b>Daily stories:</b> polls, "which frame today?", behind the scenes, Q&amp;A.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- DELIVERABLES -->
+<section id="deliverables"><div class="wrap">
+  <div class="eyebrow reveal">04 · Monthly deliverables</div>
+  <h2 class="reveal">Everything you get, <em>every month.</em></h2>
+  <div class="tbl reveal"><table>
+    <thead><tr><th>Deliverable</th><th>Detail</th><th class="r">Per month</th></tr></thead>
+    <tbody>
+      <tr><td>The Introduction</td><td>Founder films on the studio set</td><td class="r">2</td></tr>
+      <tr><td>The Luxury Lifestyle</td><td>Cinematic location films, music-led, colour graded</td><td class="r">6</td></tr>
+      <tr><td>Product Explanation</td><td>Founder-to-camera + macro product shots</td><td class="r">8</td></tr>
+      <tr><td>The Luxury Podcast (clips)</td><td>Short clips cut from the monthly episode</td><td class="r">6</td></tr>
+      <tr><td>Daily Lifestyle</td><td>Day-in-the-life, behind the scenes, founder notes</td><td class="r">8</td></tr>
+      <tr class="tot"><td>Edited videos posted</td><td>One every day</td><td class="r">30</td></tr>
+      <tr><td>Full podcast episode</td><td>25–40 min, 3-camera edit, for YouTube</td><td class="r">1</td></tr>
+      <tr><td>YouTube Shorts</td><td>Best reels re-cut and re-captioned for Shorts</td><td class="r">12</td></tr>
+      <tr><td>Instagram stories</td><td>Daily: behind the scenes, polls, Q&amp;A, store invites</td><td class="r">Daily</td></tr>
+      <tr><td>Carousels</td><td>Founder Notes and style guides</td><td class="r">4</td></tr>
+      <tr><td>LinkedIn posts</td><td>Founder lessons, written in Rishabh's voice</td><td class="r">8</td></tr>
+      <tr><td>Thumbnails and cover frames</td><td>For every reel and episode, to keep the grid consistent</td><td class="r">All</td></tr>
+      <tr><td>Raw footage handover</td><td>All shoot footage stored and shared on drive</td><td class="r">All</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<!-- SMM -->
+<section id="smm"><div class="wrap">
+  <div class="eyebrow reveal">05 · Social media management</div>
+  <h2 class="reveal">We run the accounts.<br><em>Rishabh runs the business.</em></h2>
+  <p class="lead reveal">Full management of Rishabh's Instagram, YouTube and LinkedIn, with every video collab-posted to @tommillereyewear.</p>
+  <div class="g3" style="margin-top:44px">
+    <div class="card reveal"><h4>Profile &amp; setup</h4><ul>
+      <li>Handle, bio and display photo</li><li>Highlight covers in brand style</li><li>Link-in-bio page to Tom Miller</li><li>YouTube channel art and setup</li><li>LinkedIn profile rewrite</li></ul></div>
+    <div class="card reveal"><h4>Publishing</h4><ul>
+      <li>Monthly content calendar for approval</li><li>Captions in Rishabh's voice (Hinglish)</li><li>Hashtag and keyword research</li><li>Posting at the best time</li><li>Collab posts with @tommillereyewear</li></ul></div>
+    <div class="card reveal"><h4>Community</h4><ul>
+      <li>Comments replied to daily</li><li>DMs handled within 24 hours</li><li>Comment-to-DM automation ("comment FRAME")</li><li>Leads passed to the store and WhatsApp</li><li>Spam and negative comment handling</li></ul></div>
+    <div class="card reveal"><h4>Growth</h4><ul>
+      <li>Weekly trend and audio tracking</li><li>Creator collaboration outreach</li><li>Podcast guest outreach</li><li>Cross-promotion on brand stories</li><li>Founder-only code for tracking sales</li></ul></div>
+    <div class="card reveal"><h4>Strategy</h4><ul>
+      <li>Dedicated content strategist</li><li>Monthly script bank of 40+ ideas</li><li>Competitor and benchmark tracking</li><li>Quarterly strategy review</li><li>On-camera coaching before each shoot</li></ul></div>
+    <div class="card reveal"><h4>Reporting</h4><ul>
+      <li>Monthly performance report</li><li>Followers, reach, views, saves, shares</li><li>Profile visits and link clicks</li><li>Sales via founder code and links</li><li>Monthly review call</li></ul></div>
+  </div>
+</div></section>
+
+<!-- PRODUCTION -->
+<section id="production"><div class="wrap">
+  <div class="eyebrow reveal">06 · Production</div>
+  <h2 class="reveal">Three shoot days a month.<br><em>A full crew on every one.</em></h2>
+  <p class="lead reveal">Each shoot day is up to 8 hours in Delhi NCR, planned with scripts, shot lists and styling notes sent to Rishabh 3 days before.</p>
+  <div class="g3" style="margin-top:48px">
+    <div class="shoot reveal"><small>Shoot 01 · Week 1</small><h4>Studio &amp; Podcast</h4>
+      <p style="color:var(--mute);font-size:15px">Podcast set build, full episode recording, Introduction films, Founder Notes and talking-head scripts.</p>
+      <p class="note">Output: podcast episode + 6 clips, 2 Introduction films, 4 daily-lifestyle pieces</p></div>
+    <div class="shoot reveal"><small>Shoot 02 · Week 2</small><h4>Store &amp; Product</h4>
+      <p style="color:var(--mute);font-size:15px">At the Model Town flagship: product explanations, frame checks with customers, macro product table, lens and hinge tests.</p>
+      <p class="note">Output: 8 product explanation videos + product stills and detail shots</p></div>
+    <div class="shoot reveal"><small>Shoot 03 · Week 3</small><h4>Luxury Lifestyle</h4>
+      <p style="color:var(--mute);font-size:15px">On location: luxury car, hotel or farmhouse, golf course, event or travel. Gimbal, drone and cinematic grade.</p>
+      <p class="note">Output: 6 luxury lifestyle films + 4 daily-lifestyle pieces</p></div>
+  </div>
+  <div class="card reveal" style="margin-top:40px">
+    <h4>The monthly cycle</h4>
+    <div class="g4" style="gap:24px">
+      <div><b style="font-weight:500">Week 1</b><p>Calendar and scripts approved. Shoot 01. Editing begins.</p></div>
+      <div><b style="font-weight:500">Week 2</b><p>Shoot 02. First edits shared for approval within 48 hours.</p></div>
+      <div><b style="font-weight:500">Week 3</b><p>Shoot 03. Podcast episode edited and published.</p></div>
+      <div><b style="font-weight:500">Week 4</b><p>Report, review call, next month's ideas and scripts.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- EQUIPMENT -->
+<section id="equipment"><div class="wrap">
+  <div class="eyebrow reveal">07 · Equipment on every shoot</div>
+  <h2 class="reveal">Cinema-grade kit,<br><em>included in the fee.</em></h2>
+  <p class="lead reveal">No phone-shot content on the main feed. All equipment, transport and set-up are covered by Digistick.</p>
+  <div class="kit">
+    <div class="card reveal"><h4>Cameras</h4><ul>
+      <li>Sony FX3 full-frame cinema camera <i>A-cam</i></li>
+      <li>Sony FX3 / A7S III <i>B-cam</i></li>
+      <li>Sony A7 IV <i>C-cam, podcast</i></li>
+      <li>DJI Osmo Pocket 3 <i>daily vlogs</i></li>
+      <li>iPhone 16 Pro <i>BTS and stories</i></li>
+      <li>DJI Mini 4 Pro drone <i>where permitted</i></li></ul></div>
+    <div class="card reveal"><h4>Lenses</h4><ul>
+      <li>Sony 24–70mm f/2.8 GM II <i>all-round</i></li>
+      <li>Sony 35mm f/1.4 GM <i>lifestyle</i></li>
+      <li>Sony 50mm f/1.2 GM <i>portraits</i></li>
+      <li>Sony 85mm f/1.4 GM <i>close-ups</i></li>
+      <li>Sony 90mm f/2.8 Macro G <i>product detail</i></li>
+      <li>Black Pro-Mist and ND filters <i>cinematic look</i></li></ul></div>
+    <div class="card reveal"><h4>Motion &amp; support</h4><ul>
+      <li>DJI RS 4 Pro gimbal <i>tracking shots</i></li>
+      <li>Motorised camera slider <i>product moves</i></li>
+      <li>Product turntable <i>360° frames</i></li>
+      <li>Heavy-duty tripods ×3 <i>podcast</i></li>
+      <li>Teleprompter <i>talking heads</i></li>
+      <li>7" field monitor <i>focus and framing</i></li></ul></div>
+    <div class="card reveal"><h4>Lighting</h4><ul>
+      <li>Aputure 600d / 300d II <i>key light</i></li>
+      <li>Amaran 200x bi-colour ×2 <i>fill and rim</i></li>
+      <li>Light Dome and lantern softboxes <i>soft skin</i></li>
+      <li>Nanlite PavoTube RGB ×4 <i>set colour</i></li>
+      <li>Reflectors, flags, diffusion frames <i>shaping</i></li>
+      <li>Battery power for outdoor lights <i>location</i></li></ul></div>
+    <div class="card reveal"><h4>Audio</h4><ul>
+      <li>Shure SM7B ×2 <i>podcast</i></li>
+      <li>RØDECaster Pro II <i>podcast mixer</i></li>
+      <li>DJI Mic 2 wireless lavs ×2 <i>talking heads</i></li>
+      <li>Shotgun mic on boom <i>location</i></li>
+      <li>Zoom field recorder <i>backup audio</i></li>
+      <li>Monitoring headphones <i>live check</i></li></ul></div>
+    <div class="card reveal"><h4>Set, styling &amp; data</h4><ul>
+      <li>Podcast set: chairs, table, backdrop, props <i>built once</i></li>
+      <li>Product styling kit: acrylic, mirrors, stands <i>macro table</i></li>
+      <li>Lens cleaning and anti-fingerprint kit <i>product</i></li>
+      <li>Grooming touch-up kit <i>on set</i></li>
+      <li>Fast SSDs with same-day backup <i>2 copies</i></li>
+      <li>Cloud drive for raw footage <i>shared access</i></li></ul></div>
+  </div>
+</div></section>
+
+<!-- TEAM -->
+<section id="team"><div class="wrap">
+  <div class="eyebrow reveal">08 · Your team</div>
+  <h2 class="reveal">A dedicated team <em>behind one founder.</em></h2>
+  <div class="tbl reveal"><table>
+    <thead><tr><th>Role</th><th>What they do for Rishabh</th></tr></thead>
+    <tbody>
+      <tr><td>Account lead &amp; content strategist</td><td>Owns the plan, the calendar and the monthly review. Single point of contact.</td></tr>
+      <tr><td>Scriptwriter</td><td>Turns Rishabh's stories into hooks, scripts and captions in his voice.</td></tr>
+      <tr><td>Creative director / DOP</td><td>Sets the luxury look, leads every shoot, directs Rishabh on camera.</td></tr>
+      <tr><td>Camera operator</td><td>B-cam, gimbal, drone and macro product shots.</td></tr>
+      <tr><td>Gaffer &amp; light technician</td><td>Lighting for studio, store and location.</td></tr>
+      <tr><td>Sound recordist</td><td>Clean audio for podcast and talking heads.</td></tr>
+      <tr><td>Production assistant &amp; stylist</td><td>Wardrobe and frame selection, props, grooming touch-ups, set-up.</td></tr>
+      <tr><td>Video editors (2)</td><td>Daily reels, podcast episode, Shorts and captions.</td></tr>
+      <tr><td>Colourist &amp; motion designer</td><td>Cinematic grade, titles, end cards and brand animation.</td></tr>
+      <tr><td>Graphic designer</td><td>Carousels, thumbnails, highlight covers, podcast branding.</td></tr>
+      <tr><td>Social media &amp; community manager</td><td>Posting, comments, DMs, automation, collaborations, reports.</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<!-- KPI -->
+<section id="results"><div class="wrap">
+  <div class="eyebrow reveal">09 · What we measure</div>
+  <h2 class="reveal">Reach first.<br><em>Then the sales it brings.</em></h2>
+  <div class="tbl reveal"><table>
+    <thead><tr><th>Metric</th><th>How we track it</th><th>Reviewed</th></tr></thead>
+    <tbody>
+      <tr><td>Followers and reach</td><td>Instagram, YouTube and LinkedIn insights</td><td>Monthly</td></tr>
+      <tr><td>Views, watch time, saves and shares</td><td>Per video, per category</td><td>Weekly</td></tr>
+      <tr><td>"Which frame?" comments and DMs</td><td>Community log</td><td>Weekly</td></tr>
+      <tr><td>Profile visits and link clicks</td><td>Instagram insights + UTM links</td><td>Monthly</td></tr>
+      <tr><td>Sales from founder content</td><td>Founder-only discount code + UTM orders on tommiller.in</td><td>Monthly</td></tr>
+      <tr><td>Store visits from Instagram</td><td>"Saw Rishabh on Instagram" counter at the store</td><td>Monthly</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note reveal">Targets for each metric are set together after the first month, once we have a baseline.</p>
+</div></section>
+
+<!-- INVESTMENT -->
+<section id="investment"><div class="wrap">
+  <div class="eyebrow reveal">10 · Investment</div>
+  <h2 class="reveal">One monthly fee.<br><em>Everything included.</em></h2>
+  <div class="price reveal" style="margin-top:44px">
+    <div>
+      <div class="eyebrow" style="margin-bottom:18px">Monthly retainer</div>
+      <div class="big">₹1,10,000<small> + GST / month</small></div>
+      <div class="tbl" style="margin-top:30px"><table>
+        <tr><td>Personal branding &amp; social media management</td><td class="r">₹1,10,000</td></tr>
+        <tr><td>GST @ 18%</td><td class="r">₹19,800</td></tr>
+        <tr class="tot"><td>Total payable per month</td><td class="r">₹1,29,800</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <div class="eyebrow" style="margin-bottom:12px">Included</div>
+      <ul class="check">
+        <li>Content strategy, scripts and monthly calendar</li>
+        <li>3 full-crew shoot days a month in Delhi NCR</li>
+        <li>All cameras, lenses, lights, audio and podcast kit listed above</li>
+        <li>Podcast set design and build</li>
+        <li>30 edited videos + 1 full podcast episode a month</li>
+        <li>Colour grading, motion graphics, captions, thumbnails</li>
+        <li>Full management of Instagram, YouTube and LinkedIn</li>
+        <li>Community management, DMs and automation</li>
+        <li>Podcast guest and creator outreach</li>
+        <li>Monthly report and review call</li>
+      </ul>
+    </div>
+  </div>
+  <div class="g2" style="margin-top:28px">
+    <div class="card reveal"><h4>Not included</h4><ul>
+      <li>Paid ad spend on Meta or YouTube</li>
+      <li>Paid venue, car or property rental for luxury shoots, billed at actuals with your approval</li>
+      <li>Shoots outside Delhi NCR: travel and stay at actuals</li>
+      <li>Guest fees, if any guest asks for one</li>
+      <li>Tom Miller products used in shoots</li>
+    </ul></div>
+    <div class="card reveal"><h4>Terms</h4><ul>
+      <li>Billed monthly, in advance</li>
+      <li>Work begins with Week 0 onboarding after the first payment</li>
+      <li>3-month initial term, then month to month</li>
+      <li>30 days' notice to pause or end</li>
+      <li>Two rounds of changes on every edit</li>
+      <li>All content and raw footage belong to Tom Miller</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="logos"><img src="tm_logo.svg" alt="Tom Miller" style="height:16px"><span>×</span><img src="digistick_logo_color.png" alt="Digistick" style="height:24px"></div>
+  <h2 >Let's make Rishabh <em>the face of Tom Miller.</em></h2>
+  <p class="lead" style="margin:0 auto">Confirm, and we'll book the Week 0 story interview and the first shoot date.</p>
+  <p class="note" style="margin-top:50px">Reference videos are shown only to illustrate style and belong to their respective owners. Proposal valid for 30 days from 30 November 2026.</p>
+</div></footer>
+
+<script>
+// play videos only when visible
+const vids=[...document.querySelectorAll('video')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.35});
+vids.forEach(v=>io.observe(v));
+document.querySelectorAll('.phone').forEach(p=>{
+  const v=p.querySelector('video'),b=p.querySelector('.snd');
+  const t=()=>{const m=!v.muted;vids.forEach(o=>{o.muted=true;const ob=o.parentElement.querySelector('.snd');if(ob)ob.textContent='Sound'});v.muted=m;if(!m){v.play();if(b)b.textContent='Mute'}};
+  p.addEventListener('click',t);
+});
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+</script>
+</body>
+</html>
