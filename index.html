@@ -160,6 +160,17 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 .check li{position:relative;padding:10px 0 10px 26px;border-top:1px solid var(--line);font-size:15px}
 .check li:before{content:"";position:absolute;left:3px;top:17px;width:11px;height:5px;border-left:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(-45deg)}
 
+
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink);margin-top:34px}
+.tabs button{font:500 11px "Instrument Sans";letter-spacing:.16em;text-transform:uppercase;padding:14px 0;border:0;border-left:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;position:relative}
+.tabs button:first-child{border-left:0}
+.tabs button.on{background:var(--ink);color:#fff}
+.price{margin-top:-1px}
+.price .badge{display:inline-block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--ink);padding:5px 9px;margin-bottom:10px}
+.price .who{font-size:15px;color:var(--mute);margin-top:12px}
+.price .check{text-align:left;margin-top:18px}
+.price .check li.no{color:var(--dim);text-decoration:line-through}
+.price .check li.no:before{border-color:var(--line)}
 .end{background:var(--cream);text-align:center;padding:80px 0 90px}
 .end h2{font-size:28px}
 .end .logos{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:34px;color:var(--dim)}
@@ -187,23 +198,9 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
   <div class="scroll"><i></i>Scroll · 3 min read</div>
 </div></header>
 
-<!-- WHY -->
-<section data-ch="Why now"><div class="col">
-  <div class="k rv">01 · Why now</div>
-  <h2 class="rv">People don't follow brands.<br><span>They follow founders.</span></h2>
-  <p class="sub rv">India's fastest-growing D2C brands have a founder people recognise. The founder gives the brand trust; the brand gives the founder something to sell.</p>
-  <div class="proof">
-    <div class="pc rv"><div class="n"><b>Snitch</b>Siddharth Dungarwal</div><div class="v">₹900 Cr<small>FY26, from ₹498 Cr</small></div></div>
-    <div class="pc rv"><div class="n"><b>Bombay Shaving Co.</b>Shantanu Deshpande</div><div class="v">₹635 Cr<small>FY26, from ₹266 Cr</small></div></div>
-    <div class="pc rv"><div class="n"><b>The Whole Truth</b>Shashank Mehta</div><div class="v">₹216 Cr<small>FY25, 3.3× in a year</small></div></div>
-    <div class="pc rv"><div class="n"><b>Lenskart · John Jacobs</b>Peyush Bansal</div><div class="v">920K<small>founder followers</small></div></div>
-  </div>
-  <p class="src rv">Sources: <a href="https://inc42.com/buzz/d2c-brand-snitchs-fy26-revenue-surges-80-to-%e2%82%b9900-cr/">Inc42</a>, <a href="https://yourstory.com/2026/07/bombay-shaving-company-posts-139-rise-in-revenues-for-fy26">YourStory</a>, <a href="https://entrackr.com/fintrackr/the-whole-truth-records-33x-revenue-growth-to-rs-216-cr-in-fy25-11032738">Entrackr</a>, <a href="https://qoruz.com/peyushbansal/instagram">Qoruz</a>. Every one of these founders is the most visible face of the brand.</p>
-</div></section>
-
 <!-- BEFORE AFTER -->
 <section class="cr" data-ch="90 days"><div class="col">
-  <div class="k rv">02 · What changes</div>
+  <div class="k rv">01 · What changes</div>
   <h2 class="rv">Tom Miller today,<br><span>and in 90 days.</span></h2>
   <div class="tog rv"><button id="bBefore">Today</button><button id="bAfter" class="on">In 90 days</button></div>
   <ul class="ba rv" id="ba"></ul>
@@ -211,7 +208,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- LAUNCH -->
 <section data-ch="Launch"><div class="col">
-  <div class="k rv">03 · How you start</div>
+  <div class="k rv">02 · How you start</div>
   <h2 class="rv">You don't need to be<br>a creator. <span>We make you one.</span></h2>
   <p class="sub rv">We do the thinking, scripting, shooting and posting. You bring the story and wear the frames.</p>
   <div class="tl rv">
@@ -224,7 +221,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- CONTENT -->
 <section class="cr" data-ch="Content"><div class="col">
-  <div class="k rv">04 · The content</div>
+  <div class="k rv">03 · The content</div>
   <h2 class="rv">Five categories.<br><span>One founder.</span></h2>
   <p class="sub rv">Each card shows a reference video: the look we'll match, then make our own. Swipe across, and tap a video for sound.</p>
   <div class="car" id="car">
@@ -265,7 +262,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- MONTH -->
 <section data-ch="Your month"><div class="col">
-  <div class="k rv">05 · Your month</div>
+  <div class="k rv">04 · Your month</div>
   <h2 class="rv">30 days.<br><span>30 videos.</span></h2>
   <p class="sub rv">One new video every day. Tap any day to see what goes out.</p>
   <div class="legend rv">
@@ -285,7 +282,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- SHOOTS -->
 <section class="cr" data-ch="Shoots"><div class="col">
-  <div class="k rv">06 · Production</div>
+  <div class="k rv">05 · Production</div>
   <h2 class="rv">Three shoot days.<br><span>A full crew on each.</span></h2>
   <p class="sub rv">Up to 8 hours each, in Delhi NCR. You get scripts, a shot list and styling notes 3 days before every shoot.</p>
   <div class="sh rv"><small>Shoot 01 · Week 1</small><h4>Studio &amp; Podcast</h4><p>Podcast recording, Introduction films, Founder Notes, talking heads.</p><div class="out">Podcast episode + 6 clips · 2 intro films · 4 daily pieces</div></div>
@@ -296,7 +293,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- KIT -->
 <section data-ch="Equipment"><div class="col">
-  <div class="k rv">07 · Equipment</div>
+  <div class="k rv">06 · Equipment</div>
   <h2 class="rv">Cinema-grade kit.<br><span>All included.</span></h2>
   <p class="sub rv">Nothing on your main feed is shot on a phone. Tap to see the full kit.</p>
   <div class="acc rv">
@@ -317,7 +314,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- TEAM -->
 <section class="cr" data-ch="Team"><div class="col">
-  <div class="k rv">08 · Your team</div>
+  <div class="k rv">07 · Your team</div>
   <h2 class="rv">12 people.<br><span>Behind one founder.</span></h2>
   <ul class="team rv">
     <li><b>Account lead &amp; content strategist</b><span>Owns the plan and calendar. Your single point of contact.</span></li>
@@ -336,7 +333,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- SMM -->
 <section data-ch="Management"><div class="col">
-  <div class="k rv">09 · Social media management</div>
+  <div class="k rv">08 · Social media management</div>
   <h2 class="rv">We run the accounts.<br><span>You run the business.</span></h2>
   <p class="sub rv">Full management of your Instagram, YouTube and LinkedIn. Every video is collab-posted with @tommillereyewear, so both accounts grow together.</p>
   <ul class="check rv">
@@ -354,9 +351,9 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- VALUE + PRICE -->
 <section class="cr" data-ch="Investment"><div class="col">
-  <div class="k rv">10 · Investment</div>
-  <h2 class="rv">Your own content team<br><span>would cost 3× more.</span></h2>
-  <p class="sub rv">Approximate monthly cost of building this team yourself in Delhi:</p>
+  <div class="k rv">09 · Investment</div>
+  <h2 class="rv">Three packages.<br><span>Named after your frames.</span></h2>
+  <p class="sub rv">First, what the Select team would cost to build in-house in Delhi (approximate, per month):</p>
   <div class="val rv">
     <div class="r"><span>Content strategist + scriptwriter</span><span>₹70,000</span></div>
     <div class="r"><span>Videographer / DOP (full-time)</span><span>₹60,000</span></div>
@@ -366,27 +363,9 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
     <div class="r"><span>Crew + kit rental, 3 days</span><span>₹75,000</span></div>
     <div class="r t"><span>Total, in-house</span><span>₹3,40,000+</span></div>
   </div>
-  <div class="price rv">
-    <div class="k">Digistick monthly retainer</div>
-    <div class="big">₹1,10,000</div>
-    <div class="g">+ GST, per month</div>
-    <table class="pt">
-      <tr><td>Retainer</td><td>₹1,10,000</td></tr>
-      <tr><td>GST @ 18%</td><td>₹19,800</td></tr>
-      <tr><td>Total per month</td><td>₹1,29,800</td></tr>
-    </table>
-    <span class="pday">That's about <b>₹3,667 a day</b> for a full team, a full crew and a new video every single day.</span>
-  </div>
-  <ul class="check rv">
-    <li>Strategy, scripts and monthly calendar</li>
-    <li>3 full-crew shoot days in Delhi NCR</li>
-    <li>All equipment listed above</li>
-    <li>Podcast set design and build</li>
-    <li>30 videos + 1 full podcast episode</li>
-    <li>Grading, motion graphics, captions, thumbnails</li>
-    <li>Instagram, YouTube and LinkedIn management</li>
-    <li>All content and raw footage belong to Tom Miller</li>
-  </ul>
+  <div class="tabs rv" id="tabs"><button data-p="0">Essential</button><button data-p="1" class="on">Select</button><button data-p="2">Elite</button></div>
+  <div class="price rv" id="pkg"></div>
+  <p class="fine" style="text-align:center">All packages: billed monthly + 18% GST. Content and raw footage belong to Tom Miller.</p>
   <div class="acc rv">
     <details><summary>Not included</summary><ul>
       <li>Paid ad spend on Meta or YouTube</li>
@@ -405,7 +384,7 @@ details p.a{color:var(--mute);font-size:15px;padding-bottom:18px}
 
 <!-- FAQ -->
 <section data-ch="Questions"><div class="col">
-  <div class="k rv">11 · Questions</div>
+  <div class="k rv">10 · Questions</div>
   <h2 class="rv">Before you ask.</h2>
   <div class="acc rv">
     <details><summary>I'm not comfortable on camera</summary><p class="a">Most founders aren't, at first. We start with formats where you barely talk (Luxury Lifestyle, Daily Lifestyle), coach you before every shoot and use a teleprompter for scripts. By week four it feels normal.</p></details>
@@ -460,6 +439,21 @@ const plan=[[1,'"Meet Rishabh" — the launch film'],[3,'"The Truth About Sungla
 const grid=document.getElementById('grid'),dt=document.getElementById('dt');
 plan.forEach(([c,t],i)=>{const b=document.createElement('button');b.className='day c'+c+(i==0?' sel':'');b.innerHTML=`${i+1}<small>${C[c].slice(0,3).toUpperCase()}</small>`;
   b.onclick=()=>{grid.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');dt.innerHTML=`<small>Day ${i+1} · ${C[c]}</small><p>${t}</p>`};grid.appendChild(b)});
+// packages
+const P=[
+ {n:'Essential',p:'₹70,000',g:'₹12,600',t:'₹82,600',d:'≈ ₹2,333 a day',who:'Start being seen. A steady founder presence with less production.',
+  inc:['15 edited videos a month (every other day)','2 full-crew shoot days in Delhi NCR','Introduction, Product, Daily Lifestyle and Luxury videos','Instagram + LinkedIn management','Comments and DMs handled daily','4 LinkedIn posts','Monthly report'],no:['Luxury Podcast','YouTube channel management']},
+ {n:'Select',p:'₹1,10,000',g:'₹19,800',t:'₹1,29,800',d:'≈ ₹3,667 a day',badge:'Recommended',who:'The full plan in this proposal. A new video every single day, plus your own podcast.',
+  inc:['30 edited videos a month — one every day','3 full-crew shoot days in Delhi NCR','All 5 categories, including the Luxury Podcast','1 full podcast episode + 6 clips','12 YouTube Shorts, 8 LinkedIn posts, 4 carousels','Instagram, YouTube + LinkedIn management','"Comment FRAME" automation + founder sales code','Podcast set design and build','Monthly report and review call']},
+ {n:'Elite',p:'₹1,60,000',g:'₹28,800',t:'₹1,88,800',d:'≈ ₹5,333 a day',who:'Everything in Select, scaled up — and your content turned into ads.',
+  inc:['Everything in Select','45 edited videos a month','4 full-crew shoot days in Delhi NCR','2 podcast episodes + 12 clips','Monthly product photo shoot for the brand','Meta ads management on your best videos (ad spend extra)','Event coverage: 2 events a month','Priority edits within 24 hours']}];
+const pkg=document.getElementById('pkg'),tb=[...document.querySelectorAll('#tabs button')];
+function pk(i){const x=P[i];tb.forEach((b,j)=>b.classList.toggle('on',i==j));
+ pkg.innerHTML=`${x.badge?`<span class="badge">${x.badge}</span>`:''}<div class="k">${x.n}</div><div class="big">${x.p}</div><div class="g">+ GST, per month</div><p class="who">${x.who}</p>
+ <table class="pt"><tr><td>Retainer</td><td>${x.p}</td></tr><tr><td>GST @ 18%</td><td>${x.g}</td></tr><tr><td>Total per month</td><td>${x.t}</td></tr></table>
+ <ul class="check">${x.inc.map(t=>`<li>${t}</li>`).join('')}${(x.no||[]).map(t=>`<li class="no">${t}</li>`).join('')}</ul>
+ <span class="pday">${x.d}</span>`}
+tb.forEach((b,i)=>b.onclick=()=>pk(i));pk(1);
 </script>
 </body>
 </html>
